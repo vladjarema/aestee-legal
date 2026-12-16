@@ -15,7 +15,7 @@
 </header>
 
 <h1>Privacy <i>Policy</i></h1>
-<p class="meta">Last updated: November 30, 2026</p>
+<p class="meta">Last updated: December 16, 2026</p>
 
 <p>This Privacy Policy explains how the Aestee iOS app (formerly “AesteeAI”, the “App”), operated by Volodymyr Yarema (“we”, “us”), handles information. In short: Aestee works on your device. We do not collect, store or sell your personal data, and your photos never leave your phone.</p>
 
@@ -28,7 +28,7 @@
 <p>Photos you take with Aestee are saved to your device’s photo library. The in-app Gallery shows these photos by reading your photo library on your device. We do not upload, copy or analyze your photos on any server. You control photo access at any time in iOS Settings → Aestee → Photos.</p>
 
 <h2>3. Information stored on your device</h2>
-<p>The App stores a few preferences locally on your device, such as your favorite poses, the pose styles you picked during onboarding and app settings. This information stays on your device and is removed when you delete the App.</p>
+<p>The App stores a few preferences locally on your device, such as your favorite poses, the pose styles you picked during onboarding and app settings. It also keeps a copy of the pose library it has downloaded, so the App works offline. This information stays on your device and is removed when you delete the App.</p>
 
 <h2>4. No accounts, analytics or ads</h2>
 <ul>
@@ -37,8 +37,13 @@
   <li>We do not track you across apps or websites, and we do not sell or share personal data.</li>
 </ul>
 
-<h2>5. Downloading app content</h2>
-<p>To keep the pose library and app settings up to date, the App may download configuration and content from our server. Like any internet request, this request includes technical information such as your IP address and device type. We use it only to deliver the content and keep the service secure. We do not link it to your identity or use it for tracking or advertising.</p>
+<h2>5. Pose library updates</h2>
+<p>Starting with version 2.1, the App keeps its pose library up to date by downloading new poses from our content storage, hosted by Cloudflare. When the App is opened, and at most about once an hour while you use it, it downloads a list of poses and the pose outline drawings (PDF images). These are the same for every user.</p>
+<ul>
+  <li>The download only receives content. The App sends no personal data, photos, account information, advertising identifiers or device identifiers.</li>
+  <li>Like any internet request, the download reaches Cloudflare with technical information such as your IP address and a general description of the app and iOS version. Cloudflare may keep this briefly in server logs to deliver the files and protect the service, as described in <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare’s Privacy Policy</a>. We do not use it to identify you, track you or show ads.</li>
+  <li>A full pose library is included in the App, so Aestee works without an internet connection. If a download fails, the App keeps using the poses it already has.</li>
+</ul>
 
 <h2>6. Purchases</h2>
 <p>Aestee Pro subscriptions are sold through Apple’s In-App Purchase system. Apple processes all payments, and we never receive your payment details. The App checks your subscription status on your device through Apple’s StoreKit. Apple’s handling of your data is covered by <a href="https://www.apple.com/legal/privacy/">Apple’s Privacy Policy</a>.</p>
